@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Library Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="app-shell">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="brand-icon">📚</div>
+                <div>
+                    <h1>Smart Library</h1>
+                    <p>Admin Dashboard</p>
+                </div>
+            </div>
+
+            <nav class="nav">
+                <a class="nav-item active" href="#">Dashboard</a>
+                <a class="nav-item" href="#">Books</a>
+                <a class="nav-item" href="#">Issued Books</a>
+                <a class="nav-item" href="#">Users</a>
+                <a class="nav-item" href="#">Settings</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Spring Boot + MySQL</p>
+            </div>
+        </aside>
+
+        <main class="main">
+            <header class="topbar">
+                <div>
+                    <h2>Library Overview</h2>
+                    <p>Manage books, users, and issuing in one place.</p>
+                </div>
+
+                <div class="search-wrap">
+                    <input type="text" id="searchInput" placeholder="Search books by title or author..." />
+                </div>
+            </header>
+
+            <section class="stats-grid">
+                <article class="stat-card">
+                    <span>Total Books</span>
+                    <strong id="totalBooks">0</strong>
+                </article>
+
+                <article class="stat-card">
+                    <span>Available</span>
+                    <strong id="availableBooks">0</strong>
+                </article>
+
+                <article class="stat-card">
+                    <span>Issued</span>
+                    <strong id="issuedBooks">0</strong>
+                </article>
+
+                <article class="stat-card">
+                    <span>Users</span>
+                    <strong>24</strong>
+                </article>
+            </section>
+
+            <section class="content-head">
+                <h3>Books Collection</h3>
+                <button class="primary-btn">+ Add Book</button>
+            </section>
+
+            <section id="booksGrid" class="books-grid"></section>
+
+            <div id="emptyState" class="empty-state hidden">
+                <h3>No books found</h3>
+                <p>Try changing your search keyword.</p>
+            </div>
+
+            <div id="loadingState" class="loading-state">
+                Loading books...
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
